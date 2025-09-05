@@ -1,0 +1,9 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+Scripts/
+saved_images/
+share/
+data_download/
+data/
+Include/
+Lib/
+__pycache__/
