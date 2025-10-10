@@ -11,3 +11,4 @@ yamaha_seg/
 bin/
 lib/
 lib64
+my_checkpoint.pth.tar
