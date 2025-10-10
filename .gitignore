@@ -7,3 +7,7 @@ data/
 Include/
 Lib/
 __pycache__/
+yamaha_seg/
+bin/
+lib/
+lib64
